@@ -1,0 +1,14 @@
+﻿@page
+@model Snackis.Pages.Views.CategoryPageModel
+@{
+}
+<H2>@Model.ThisCategory.Name</H2>
+
+@foreach (var post in @Model.Posts)
+{
+    
+
+    <a asp-page="/Views/InspekteraText" asp-route-id="@post.Id">
+        <h3 style="background-color: lightblue; padding: 10px;">@post.Title</h3>
+    </a>
+}
