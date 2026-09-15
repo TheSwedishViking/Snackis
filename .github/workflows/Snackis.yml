@@ -9,4 +9,8 @@ jobs:
       - name: Step 1
         run: echo "Hello world, from workflow"
         
+      - name: print-some-context
+        run: echo "Repository: ${{ github.action }}"
+          
+        
   
